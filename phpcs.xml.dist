@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<ruleset name="Image Smartly">
+	<description>PHPCS ruleset for the Image Smartly WordPress plugin.</description>
+
+	<!-- Scan only the plugin directory -->
+	<file>./image-smartly/</file>
+
+	<!-- Exclude index.php "silence is golden" files -->
+	<exclude-pattern>*/index.php</exclude-pattern>
+
+	<!-- Only check PHP files -->
+	<arg name="extensions" value="php"/>
+
+	<!-- Show sniff codes in reports -->
+	<arg value="sp"/>
+
+	<!-- Use colors in output -->
+	<arg name="colors"/>
+
+	<!-- Check up to 8 files simultaneously -->
+	<arg name="parallel" value="8"/>
+
+	<!-- WordPress Coding Standards -->
+	<rule ref="WordPress">
+		<!-- Allow short array syntax [] -->
+		<exclude name="Universal.Arrays.DisallowShortArraySyntax"/>
+	</rule>
+
+	<!-- Enforce text domain -->
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="image-smartly"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- Enforce function/class/constant prefixes -->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="ism_"/>
+				<element value="Ism_"/>
+				<element value="ISM_"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- PHP compatibility — 7.4+ -->
+	<rule ref="PHPCompatibilityWP"/>
+	<config name="testVersion" value="7.4-"/>
+
+	<!-- WordPress minimum version -->
+	<config name="minimum_wp_version" value="6.3"/>
+</ruleset>

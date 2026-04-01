@@ -1,0 +1,43 @@
+## Description
+
+<!-- Briefly describe what this PR does. -->
+
+## Related Issue
+
+<!-- Link to the issue this PR addresses. Use "Closes #123" to auto-close. -->
+
+Closes #
+
+## Type of Change
+
+- [ ] Bug fix (non-breaking change that fixes an issue)
+- [ ] New feature (non-breaking change that adds functionality)
+- [ ] Enhancement (improvement to existing functionality)
+- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
+- [ ] Documentation update
+
+## Changes Made
+
+<!-- List the specific changes made in this PR. -->
+
+-
+
+## Testing
+
+<!-- Describe how you tested these changes. -->
+
+1.
+2.
+
+## Screenshots
+
+<!-- If applicable, add screenshots showing the changes. -->
+
+## Checklist
+
+- [ ] My code follows the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/)
+- [ ] I have used `declare(strict_types=1)` in new PHP files
+- [ ] All user input is sanitized and all output is escaped
+- [ ] All strings visible to users are translatable via `__()` or `esc_html__()`
+- [ ] I have tested in both Classic Editor and Gutenberg
+- [ ] PHPCS passes with no errors

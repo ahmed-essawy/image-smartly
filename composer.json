@@ -1,0 +1,30 @@
+{
+  "name": "ahmed-essawy/image-smartly",
+  "description": "External image management WordPress plugin. Self-host external images, use external URLs as featured images, paste from clipboard, batch process content images, and more.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/ahmed-essawy/image-smartly",
+  "authors": [
+    {
+      "name": "Ahmed Essawy",
+      "homepage": "https://minicad.io"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "wp-coding-standards/wpcs": "^3.0",
+    "phpcompatibility/phpcompatibility-wp": "*",
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  },
+  "scripts": {
+    "phpcs": "phpcs",
+    "phpcbf": "phpcbf"
+  }
+}
